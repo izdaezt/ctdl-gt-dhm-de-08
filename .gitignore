@@ -1,0 +1,5 @@
+# File chạy sau khi biên dịch
+quanlyshop
+quanlycuahang
+*.exe
+.DS_Store

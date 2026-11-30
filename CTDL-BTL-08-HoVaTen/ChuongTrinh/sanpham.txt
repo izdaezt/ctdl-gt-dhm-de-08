@@ -1,0 +1,12 @@
+SP01|Áo thun nam cổ tròn|Áo|M|150000|40
+SP02|Áo sơ mi trắng công sở|Áo|L|320000|25
+SP03|Áo khoác bomber|Áo|XL|550000|12
+SP04|Quần jean nam slimfit|Quần|32|420000|30
+SP05|Quần tây công sở|Quần|30|380000|18
+SP06|Quần short kaki|Quần|M|220000|0
+SP07|Váy xòe hoa nhí|Váy|S|390000|15
+SP08|Đầm dạ hội đỏ|Váy|M|1250000|5
+SP09|Chân váy chữ A|Váy|S|260000|22
+SP10|Mũ lưỡi trai|Phụ kiện|Free|90000|60
+SP11|Thắt lưng da nam|Phụ kiện|Free|280000|3
+SP12|Khăn lụa họa tiết|Phụ kiện|Free|175000|14
